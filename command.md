@@ -523,4 +523,29 @@ student@programminglab-55:~$ sudo nmap -A 10.10.1.90/16
 [sudo] password for student: 
 student is not in the sudoers file.  This incident will be reported.
 student@programminglab-55:~$ 
+mtech@programminglab-55:~$ man nmap
+mtech@programminglab-55:~$ sudo apt install tcpdump
+[sudo] password for mtech: 
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+tcpdump is already the newest version (4.9.3-4ubuntu0.3).
+tcpdump set to manually installed.
+The following packages were automatically installed and are no longer required:
+  apt-clone archdetect-deb dmraid gir1.2-goa-1.0 gir1.2-timezonemap-1.0 gir1.2-xkl-1.0 kpartx kpartx-boot libdebian-installer4 libdmraid1.0.0.rc16 libfwupdplugin1
+  libtimezonemap-data libtimezonemap1 libxmlb1 linux-headers-oem-20.04c linux-image-oem-20.04c python3-icu python3-pam rdate
+Use 'sudo apt autoremove' to remove them.
+0 upgraded, 0 newly installed, 0 to remove and 55 not upgraded.
+mtech@programminglab-55:~$ sudo tcpdump -A tcp
+[sudo] password for mtech: 
+tcpdump: verbose output suppressed, use -v or -vv for full protocol decode
+listening on enp1s0, link-type EN10MB (Ethernet), capture size 262144 bytes
+15:35:17.010085 IP 20.207.73.82.https > programminglab-55.49454: Flags [P.], seq 705106905:705106944, ack 1952496299, win 1540, options [nop,nop,TS val 1799966 ecr 3471883152], length 39
+E..[.)@.@.....IR
+
+.Z....*...t`.............
+..w........."`_R...w.U...UN.&Y8.Q.].Z........E.
+15:35:17.010317 IP programminglab-55.49454 > 20.207.73.82.https: Flags [P.], seq 1:40, ack 39, win 501, options [nop,nop,TS val 3471913152 ecr 1799966], length 39
+E..[.>@.@.!.
+
 
